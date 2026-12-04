@@ -482,7 +482,7 @@
       cursor: pointer;
     }
 
-    /* Always-Visible Fixed Bottom Bar (Amount total + ₹699 ₹149 + Discount + BUY NOW ->) */
+    /* Always-Visible Fixed Bottom Bar */
     .cf-sticky-bar {
       position: fixed !important;
       left: 0 !important;
@@ -810,13 +810,13 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
     </footer>
   </div>
 
-  <!-- Always-Visible Fixed Bottom Bar (Amount total + ₹699 ₹149 + Discount + BUY NOW ->) -->
+  <!-- Always-Visible Fixed Bottom Bar -->
   <div class="cf-sticky-bar" id="alwaysBuyNowBar">
     <div class="cf-sticky-inner">
       <div class="cf-amount-row">
         <span class="cf-amount-label">Amount total</span>
         <div class="cf-amount-values">
-          <span class="cf-sticky-mrp" id="stickyMrpText">₹699</span>
+          <span class="cf-sticky-mrp" id="stickyMrpText">₹100</span>
           <span class="cf-sticky-price" id="stickyPriceText">₹149</span>
           <span class="cf-sticky-discount" id="stickyDiscountText">79% OFF</span>
         </div>
@@ -936,7 +936,7 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
     // LOCKED TECHNICAL INTEGRATIONS (Protected & Hard-Coded)
     // =========================================================================
     const LOCKED_CONFIG = Object.freeze({
-      checkoutUrl: "https://superprofile.bio/vp/iYKL_Nrt?checkout=true",
+      checkoutUrl: "https://superprofile.bio/vp/yjQYvP_k?checkout=true",
       webhookUrl: "https://script.google.com/macros/s/AKfycbyIrlZd2ud3F95ByoUNpHnZdSDkCHfarzju47bw18x3QnbHSmyuafyNL3e1_L-HgbeahQ/exec",
       pixelIds: ["1772759943801625", "1921547002553870", "2359502918180205"],
       deliveryLinkBase64: "aHR0cHM6Ly9kcml2ZS5nb29nbGUuY29t",
@@ -949,7 +949,7 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
     const DEFAULT_STATE = {
       title: "BIGGEST VIRAL VIDEO BUNDLE",
       price: 149,
-      mrp: 699,
+      mrp: 100,
       creatorName: "Pritam mishara",
       creatorBio: "Welcome to my SuperProfile! 🚀",
       unlockBadgeText: "Unlocks Digital Products",
@@ -1170,7 +1170,7 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
 
     function renderStorefront() {
       const priceNum = Number(state.price) || 149;
-      const mrpNum = Number(state.mrp) || 699;
+      const mrpNum = Number(state.mrp) || 100;
       const discountPct = mrpNum > priceNum ? Math.round(((mrpNum - priceNum) / mrpNum) * 100) : 79;
 
       document.title = `${state.title} — ${state.creatorName}`;
@@ -1385,7 +1385,7 @@ Get instant access to a massive collection of Hindi entertainment and viral albu
         ...state,
         title: document.getElementById("editTitle").value.trim() || DEFAULT_STATE.title,
         price: Number(document.getElementById("editPrice").value) || 149,
-        mrp: Number(document.getElementById("editMrp").value) || 699,
+        mrp: Number(document.getElementById("editMrp").value) || 100,
         creatorName: document.getElementById("editCreatorName").value.trim() || DEFAULT_STATE.creatorName,
         creatorBio: document.getElementById("editCreatorBio").value.trim() || DEFAULT_STATE.creatorBio,
         description: document.getElementById("editDescription").value,
